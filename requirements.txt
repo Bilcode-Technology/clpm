@@ -1,0 +1,4 @@
+numpy>=1.26
+dash>=2.16
+plotly>=5.20
+asyncua>=1.1

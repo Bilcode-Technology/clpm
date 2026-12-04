@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Playwright
+.playwright-mcp/
+playwright-report/
+test-results/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Local config / secrets
+config/
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.secret
+secrets/
+
+# Data / logs
+data/
+*.log
+*.log.*
+logs/
+
+# Misc
+*.docx
+*.pdf
+*.tmp
+*.temp
+*.bak
+
+# Bytecode / compiled
+*.so
+*.dylib
+*.dll
+
+# Package manager
+*.lock (keep if you want lockfiles tracked — remove this line if desired)
